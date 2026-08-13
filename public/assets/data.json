@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "itemName": "Passport",
+    "location": "Bedroom - Top Drawer",
+    "lastSeen": "2026-07-11"
+  },
+  {
+    "id": 2,
+    "itemName": "Driver's License",
+    "location": "Wallet",
+    "lastSeen": "2026-07-20"
+  },
+  {
+    "id": 3,
+    "itemName": "Spare House Keys",
+    "location": "Kitchen - Small Basket",
+    "lastSeen": "2026-06-15"
+  },
+  {
+    "id": 4,
+    "itemName": "Camera Charger",
+    "location": "Office - Cable Box",
+    "lastSeen": "2026-05-28"
+  },
+  {
+    "id": 5,
+    "itemName": "Birth Certificate",
+    "location": "Bedroom - Document Folder",
+    "lastSeen": "2026-03-12"
+  },
+  {
+    "id": 6,
+    "itemName": "Wireless Earbuds",
+    "location": "Living Room - Side Table",
+    "lastSeen": "2026-07-22"
+  },
+  {
+    "id": 7,
+    "itemName": "Power Bank",
+    "location": "Travel Backpack",
+    "lastSeen": "2026-07-05"
+  },
+  {
+    "id": 8,
+    "itemName": "Measuring Tape",
+    "location": "Garage - Tool Box",
+    "lastSeen": "2026-04-19"
+  },
+  {
+    "id": 9,
+    "itemName": "Sunglasses",
+    "location": "Car - Glove Compartment",
+    "lastSeen": "2026-07-18"
+  },
+  {
+    "id": 10,
+    "itemName": "Medical Records",
+    "location": "Office - Filing Cabinet",
+    "lastSeen": "2026-02-08"
+  },
+  {
+    "id": 11,
+    "itemName": "TV Remote",
+    "location": "Living Room - Sofa Drawer",
+    "lastSeen": "2026-07-23"
+  },
+  {
+    "id": 12,
+    "itemName": "Flashlight",
+    "location": "Kitchen - Emergency Cabinet",
+    "lastSeen": "2026-06-30"
+  },
+  {
+    "id": 13,
+    "itemName": "Watch",
+    "location": "Bedroom - Jewelry Box",
+    "lastSeen": "2026-07-16"
+  },
+  {
+    "id": 14,
+    "itemName": "Laptop Adapter",
+    "location": "Office - Desk Drawer",
+    "lastSeen": "2026-07-21"
+  },
+  {
+    "id": 15,
+    "itemName": "Umbrella",
+    "location": "Entryway Closet",
+    "lastSeen": "2026-06-25"
+  }
+]

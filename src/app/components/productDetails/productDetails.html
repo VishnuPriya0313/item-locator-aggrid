@@ -1,0 +1,56 @@
+@if (selectedProduct(); as product) {
+  <div
+    class="modal-backdrop"
+    role="presentation"
+    (click)="close()">
+
+    <section
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      [attr.aria-label]="product.title + ' details'"
+      (click)="$event.stopPropagation()">
+
+      <button
+        class="close-button"
+        type="button"
+        aria-label="close product details"
+        (click)="close()">
+        x
+      </button>
+
+      <img
+        class="product-image"
+        [src]="product.thumbnail"
+        [alt]="product.title">
+
+      <div class="product-content">
+        <span class="category"> {{ product.category }}</span>
+
+        <h2>{{ product.title }}</h2>
+        <p class="description">{{ product.description }}</p>
+        <div class="details-grid">
+          <div>
+            <span>Price</span>
+            <strong> {{ product.price }}</strong>
+          </div>
+
+          <div>
+            <span>Brand</span>
+            <strong>{{ product.brand || 'Not Listed' }}</strong>
+          </div>
+
+          <div>
+            <span>Rating</span>
+            <strong>{{ product.rating || 'Not Rated' }}</strong>
+          </div>
+
+          <div>
+            <span>Stock</span>
+            <strong>{{ product.stock }}</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+}

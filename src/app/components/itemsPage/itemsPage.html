@@ -1,0 +1,29 @@
+<section class="items-page">
+  <div class="page-heading">
+    <div>
+      <a routerLink="/" class="home-link">
+        <h1>Item Locator</h1>
+      </a>
+
+      <p>Find where you stored your everyday items.</p>
+    </div>
+
+    <button
+      class="export-button"
+      type="button"
+      (click)="exportToCsv()">
+      Export
+    </button>
+  </div>
+
+  <ag-grid-angular
+    class="item-grid"
+    [rowData]="rowData()"
+    [columnDefs]="colDefs"
+    [defaultColDef]="defaultColDef"
+    (gridReady)= "onGridReady($event)"
+    (rowClicked)="onRowClicked($event)">
+  </ag-grid-angular>
+
+  <product-details/>
+</section>

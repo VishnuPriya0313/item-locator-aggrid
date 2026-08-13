@@ -1,0 +1,30 @@
+<h1>Login</h1>
+
+<form class="loginForm" (ngSubmit)="onLogin()">
+    <div>
+        <label for="email">Email</label>
+        <input
+            id="email"
+            name="email"
+            type="email"
+            [(ngModel)]="email"
+            required
+        />
+    </div>
+
+    <div>
+        <label for="password">Password</label>
+        <input
+            id="password"
+            name="password"
+            type="password"
+            [(ngModel)]="password"
+            required
+        />
+    </div>
+
+    <button type="submit">Login</button>
+    @if (message()) {
+    <p>{{ message() }}</p>
+    }
+</form>
